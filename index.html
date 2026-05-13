@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms & Conditions - Play Port</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Language Switcher */
+        .language-switcher {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 30px;
+            flex-wrap: wrap;
+            position: sticky;
+            top: 10px;
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            z-index: 100;
+        }
+
+        .lang-btn {
+            padding: 10px 25px;
+            border: 2px solid #667eea;
+            background: white;
+            color: #667eea;
+            cursor: pointer;
+            border-radius: 25px;
+            font-size: 1em;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .lang-btn:hover {
+            background: #e9ecef;
+        }
+
+        .lang-btn.active {
+            background: #667eea;
+            color: white;
+            box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+        }
+
+        .lang-content {
+            display: none;
+        }
+
+        .lang-content.active {
+            display: block;
+            animation: fadeIn 0.4s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .header {
+            text-align: center;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+
+        .header h1 {
+            color: #667eea;
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .company-info {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            border-left: 4px solid #667eea;
+        }
+
+        .company-info p {
+            margin: 8px 0;
+            font-size: 0.95em;
+        }
+
+        .company-info strong {
+            color: #667eea;
+        }
+
+        .section {
+            margin-bottom: 30px;
+        }
+
+        .section h2 {
+            color: #764ba2;
+            font-size: 1.5em;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #e9ecef;
+        }
+
+        .section p, .section ul {
+            margin-bottom: 12px;
+            text-align: justify;
+        }
+
+        .section ul {
+            margin-left: 25px;
+        }
+
+        .section li {
+            margin-bottom: 8px;
+        }
+
+        .warning-box {
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+
+        .warning-box strong {
+            color: #856404;
+        }
+
+        .important-notice {
+            background: #d1ecf1;
+            border-left: 4px solid #17a2b8;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 2px solid #e9ecef;
+            color: #6c757d;
+            font-size: 0.9em;
+        }
+
+        .effective-date {
+            background: #667eea;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 5px;
+            display: inline-block;
+            margin-bottom: 20px;
+        }
+
+        /* Sinhala & Tamil font support */
+        .lang-si {
+            font-family: 'Iskoola Pota', 'Nirmala UI', 'Segoe UI', sans-serif;
+            line-height: 1.8;
+        }
+
+        .lang-ta {
+            font-family: 'Latha', 'Nirmala UI', 'Segoe UI', sans-serif;
+            line-height: 1.8;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 20px;
+            }
+
+            .header h1 {
+                font-size: 1.6em;
+            }
+
+            .section h2 {
+                font-size: 1.2em;
+            }
+
+            .lang-btn {
+                padding: 8px 18px;
+                font-size: 0.9em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Language Switcher -->
+        <div class="language-switcher">
+            <button class="lang-btn active" onclick="switchLang('en', this)">English</button>
+            <button class="lang-btn" onclick="switchLang('si', this)">සිංහල</button>
+            <button class="lang-btn" onclick="switchLang('ta', this)">தமிழ்</button>
+        </div>
+
+        <!-- ============================================ -->
+        <!-- ENGLISH VERSION -->
+        <!-- ============================================ -->
+        <div id="lang-en" class="lang-content active">
+            <div class="header">
+                <h1>Terms & Conditions</h1>
+                <div class="effective-date">Effective Date: 1st November 2025</div>
+            </div>
+
+            <div class="company-info">
+                <p><strong>Website/App Name:</strong> Play Port</p>
+                <p><strong>Operator:</strong> Play Port (Private) Limited</p>
+                <p><strong>Registered Address:</strong> 5th Floor, Tower 03, AVIC Astoria, 418 R.A. De Silva Mawatha, Colombo 03, Sri Lanka</p>
+                <p><strong>Email:</strong> info@playport.lk</p>
+                <p><strong>Telephone:</strong> +94 76 779 9646</p>
+                <p><strong>Website:</strong> <a href="http://www.playport.lk" style="color: #667eea;">www.playport.lk</a></p>
+            </div>
+
+            <div class="section">
+                <h2>1. Acceptance of Terms</h2>
+                <p>By accessing or using this website, mobile app, or any related services ("Platform"), you agree to be bound by this Disclaimer and Terms Agreement ("Agreement").</p>
+                <p>If you do not agree with any part of these terms, you must immediately discontinue using the Platform.</p>
+                <p>This Agreement, along with the Privacy Policy, governs all activities and interactions between Play Port (Private) Limited ("the Company", "we", "us", or "our") and users ("you", "your") of the Platform.</p>
+            </div>
+
+            <div class="section">
+                <h2>2. Legal Eligibility</h2>
+                <ul>
+                    <li>You must be at least 18 years of age and legally competent to participate.</li>
+                    <li>You are responsible for ensuring that online betting or gaming is lawful under the laws applicable to your location.</li>
+                    <li>Access or participation by users located in jurisdictions where online gaming is restricted or prohibited (including certain areas of Sri Lanka) is strictly prohibited.</li>
+                    <li>Play Port (Private) Limited reserves the right to request proof of age or identity at any time and to suspend access if verification is not provided.</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>3. Licensing and Compliance</h2>
+                <ul>
+                    <li>Play Port (Private) Limited operates subject to the Betting and Gaming Levy Act, No. 40 of 1988 (as amended) and other applicable regulations of Sri Lanka.</li>
+                    <li>The Company adheres to the Electronic Transactions Act, No. 19 of 2006, and the Computer Crimes Act, No. 24 of 2007.</li>
+                    <li>The Company does not promote, facilitate, or operate any illegal gaming or unlicensed betting activity, whether within or outside Sri Lanka.</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>4. Risk Acknowledgement</h2>
+                <div class="warning-box">
+                    <p><strong>Important:</strong> You acknowledge and accept that:</p>
+                </div>
+                <ul>
+                    <li>Participation in gaming and betting activities involves financial risk, including the potential loss of money.</li>
+                    <li>The Platform is offered for entertainment purposes only.</li>
+                    <li>Play Port (Private) Limited does not guarantee any winnings, and past results or outcomes do not imply future success.</li>
+                    <li>You participate voluntarily and at your own risk.</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>5. No Warranty or Guarantee</h2>
+                <p>All services, information, and gaming content are provided "as is" and "as available".</p>
+                <ul>
+                    <li>Play Port (Private) Limited does not warrant that the Platform will be uninterrupted, error-free, or free from security vulnerabilities.</li>
+                    <li>The Company is not responsible for technical errors, software bugs, or service downtime.</li>
+                    <li>Game results are determined by licensed randomization or algorithmic systems and are final and binding.</li>
+                    <li>If the game refreshes while you are playing and you lose your turn or progress, PlayPort will not be responsible for any loss or inconvenience.</li>
+                    <li>If your turn times out during rotation, PlayPort will not be responsible for any missed opportunity or loss.</li>
+                    <li>If your internet connection is lost or unstable while playing, PlayPort will not be responsible for any issues or losses that occur as a result.</li>
+                    <li>In order to submit a withdrawal request players have to complete the game first.</li>
+                    <li>If your SIM card is removed, or you cannot receive the OTP and therefore cannot log in, PlayPort will not be responsible for any impact on your account access.</li>
+                    <li>If you provide incorrect account details when making a withdrawal request, PlayPort will not be responsible for any delays, transaction failures, or losses resulting from the incorrect information.</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>6. Responsible Gaming</h2>
+                <div class="important-notice">
+                    <p><strong>We are committed to responsible gaming.</strong> Play Port (Private) Limited encourages all users to engage safely and within their means.</p>
+                </div>
+                <ul>
+                    <li>Users may request self-exclusion or set deposit/spending limits where available.</li>
+                    <li>If you believe you have a gambling problem, please seek professional help.</li>
+                    <li><strong>Support services in Sri Lanka:</strong> Sumithrayo Sri Lanka Hotline: 0112 682535</li>
+                    <li>The Company may suspend or permanently close accounts displaying signs of compulsive gambling or misuse.</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>7. Financial Transactions</h2>
+                <ul>
+                    <li>All deposits, withdrawals, and monetary transactions must be made via authorized payment channels approved by Play Port (Private) Limited.</li>
+                    <li>Users must comply with the Financial Transactions Reporting Act, No. 6 of 2006 and applicable anti-money laundering (AML) and counter-terrorism financing (CTF) regulations.</li>
+                    <li>The Company reserves the right to withhold or reverse transactions in the event of suspicious, fraudulent, or unlawful activity.</li>
+                    <li><strong>Mandatory Play-Through Requirement:</strong> Once a user makes a deposit, they are required to play (wager) at least <strong>1.5 times</strong> the deposited amount before being eligible to request a withdrawal. For example, if a user deposits LKR 1,000, they must wager a minimum of LKR 1,500 in gameplay before initiating any withdrawal request.</li>
+                    <li><strong>Early Withdrawal Penalty:</strong> If a user requests a withdrawal without fulfilling the 1.5x play-through requirement, the Company reserves the right to deduct <strong>20%</strong> of the withdrawal amount as a processing/administrative fee. The remaining 80% will be released to the user.</li>
+                    <li><strong>Withdrawal Limits:</strong> The minimum withdrawal amount permitted per transaction is <strong>LKR 1,000</strong>, and the maximum withdrawal amount permitted per transaction is <strong>LKR 5,000</strong>. Requests outside this range will not be processed.</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>8. Limitation of Liability</h2>
+                <p>To the fullest extent permitted by Sri Lankan law, Play Port (Private) Limited, its directors, employees, and affiliates shall not be liable for any:</p>
+                <ul>
+                    <li>Financial losses, loss of winnings, or profits;</li>
+                    <li>Indirect, incidental, or consequential damages;</li>
+                    <li>Service interruptions, system errors, or unauthorized access;</li>
+                    <li>Acts or omissions of third-party service providers.</li>
+                </ul>
+                <p>Your sole remedy for dissatisfaction with the Platform is to discontinue its use.</p>
+            </div>
+
+            <div class="section">
+                <h2>9. User Responsibilities</h2>
+                <p>By using this Platform, you agree to:</p>
+                <ul>
+                    <li>Keep your login credentials secure and confidential;</li>
+                    <li>Provide accurate and truthful information when registering or transacting;</li>
+                    <li>Not use the Platform for money laundering, fraud, or unlawful purposes;</li>
+                    <li>Not attempt to hack, reverse-engineer, or manipulate the Platform or its results.</li>
+                </ul>
+                <p>Violation of these obligations may result in immediate account termination, forfeiture of winnings, and legal action under Sri Lankan law.</p>
+            </div>
+
+            <div class="section">
+                <h2>10. Intellectual Property</h2>
+                <ul>
+                    <li>All trademarks, game software, text, graphics, interfaces, and other materials on the Platform are the exclusive property of Play Port (Private) Limited.</li>
+                    <li>You may not reproduce, distribute, or modify any material without prior written permission.</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>11. Dispute Resolution</h2>
+                <ul>
+                    <li>Any dispute, controversy, or claim arising out of or relating to this Agreement shall first be attempted to be resolved amicably.</li>
+                    <li>If unresolved, it shall be submitted to the exclusive jurisdiction of the courts of Colombo, Sri Lanka.</li>
+                    <li>Proceedings shall be conducted in English, and Sri Lankan law shall apply.</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>12. Modifications to Terms</h2>
+                <ul>
+                    <li>Play Port (Private) Limited reserves the right to amend, modify, or update these terms at any time without prior notice.</li>
+                    <li>Changes take effect upon posting on the Platform. Continued use constitutes acceptance of the revised terms.</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>13. Governing Law</h2>
+                <p>This Agreement shall be governed by and construed in accordance with the laws of the Democratic Socialist Republic of Sri Lanka.</p>
+            </div>
+
+            <div class="section">
+                <h2>14. Final Disclaimer</h2>
+                <p>Play Port (Private) Limited operates this Platform solely for licensed gaming and entertainment purposes.</p>
+                <p>The Company does not promote illegal gambling or target users in jurisdictions where such activities are restricted.</p>
+                <p><strong>By registering, logging in, or using the Platform, you confirm that you:</strong></p>
+                <ul>
+                    <li>Understand the risks associated with online gaming;</li>
+                    <li>Are participating voluntarily and lawfully; and</li>
+                    <li>Accept all terms and responsibilities contained in this Agreement.</li>
+                </ul>
+            </div>
+
+            <div class="footer">
+                <p>&copy; 2025 Play Port (Private) Limited. All rights reserved.</p>
+                <p>For questions or concerns, please contact us at info@playport.lk</p>
+            </div>
+        </div>
+
+        <!-- ============================================ -->
+        <!-- SINHALA VERSION -->
+        <!-- ============================================ -->
+        <div id="lang-si" class="lang-content lang-si">
+            <div class="header">
+                <h1>නියම සහ කොන්දේසි</h1>
+                <div class="effective-date">බලාත්මක දිනය: 2025 නොවැම්බර් 1</div>
+            </div>
+
+            <div class="company-info">
+                <p><strong>වෙබ් අඩවියේ/යෙදුමේ නම:</strong> Play Port</p>
+                <p><strong>මෙහෙයුම්කරු:</strong> Play Port (Private) Limited</p>
+                <p><strong>ලියාපදිංචි ලිපිනය:</strong> 5වන මහල, ටවර් 03, AVIC Astoria, 418 ආර්.ඒ. ද සිල්වා මාවත, කොළඹ 03, ශ්‍රී ලංකාව</p>
+                <p><strong>විද්‍යුත් තැපෑල:</strong> info@playport.lk</p>
+                <p><strong>දුරකථන:</strong> +94 76 779 9646</p>
+                <p><strong>වෙබ් අඩවිය:</strong> <a href="http://www.playport.lk" style="color: #667eea;">www.playport.lk</a></p>
+            </div>
+
+            <div class="section">
+                <h2>1. නියමයන් පිළිගැනීම</h2>
+                <p>මෙම වෙබ් අඩවියට, ජංගම යෙදුමට, හෝ ඒ ආශ්‍රිත සේවාවන්ට ("වේදිකාව") ප්‍රවේශ වීමෙන් හෝ භාවිතා කිරීමෙන්, ඔබ මෙම වගවීම් සහ නියම ගිවිසුම ("ගිවිසුම") විසින් බැඳී සිටීමට එකඟ වේ.</p>
+                <p>මෙම නියමයන්හි කිසියම් කොටසකට ඔබ එකඟ නොවන්නේ නම්, ඔබ වහාම වේදිකාව භාවිතා කිරීම නැවැත්විය යුතුය.</p>
+                <p>මෙම ගිවිසුම, රහස්‍යතා ප්‍රතිපත්තිය සමඟ, Play Port (Private) Limited ("සමාගම", "අපි", "අප", හෝ "අපේ") සහ වේදිකාවේ පරිශීලකයින් ("ඔබ", "ඔබේ") අතර සියලුම කටයුතු සහ අන්තර්ක්‍රියා පාලනය කරයි.</p>
+            </div>
+
+            <div class="section">
+                <h2>2. නෛතික සුදුසුකම්</h2>
+                <ul>
+                    <li>සහභාගී වීමට ඔබ අවම වශයෙන් වයස අවුරුදු 18ක් සහ නීතිමය වශයෙන් සුදුසුකම් ලත් අයෙකු විය යුතුය.</li>
+                    <li>ඔබේ ස්ථානයට අදාළ නීති යටතේ ඔන්ලයින් ඔට්ටු තැබීම හෝ ක්‍රීඩාව නීත්‍යානුකූල බව සහතික කිරීමේ වගකීම ඔබ සතුය.</li>
+                    <li>ඔන්ලයින් ක්‍රීඩාව සීමා කර හෝ තහනම් කර ඇති අධිකරණ බල ප්‍රදේශවල (ශ්‍රී ලංකාවේ ඇතැම් ප්‍රදේශ ඇතුළුව) පිහිටා සිටින පරිශීලකයින්ගේ ප්‍රවේශය හෝ සහභාගිත්වය දැඩි ලෙස තහනම් වේ.</li>
+                    <li>Play Port (Private) Limited විසින් ඕනෑම අවස්ථාවක වයස හෝ අනන්‍යතා සාක්ෂි ඉල්ලීමට සහ සත්‍යාපනය ලබා නොදුන්නේ නම් ප්‍රවේශය අත්හිටුවීමට අයිතිය රඳවාගනී.</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>3. බලපත්‍ර හා අනුකූලතාව</h2>
+                <ul>
+                    <li>Play Port (Private) Limited 1988 අංක 40 දරන ඔට්ටු ඇල්ලීමේ සහ සූදුවේ බදු පනත (සංශෝධිත පරිදි) සහ ශ්‍රී ලංකාවේ අනෙකුත් අදාළ රෙගුලාසි වලට යටත්ව ක්‍රියාත්මක වේ.</li>
+                    <li>සමාගම 2006 අංක 19 දරන විද්‍යුත් ගනුදෙනු පනත සහ 2007 අංක 24 දරන පරිගණක අපරාධ පනත අනුගමනය කරයි.</li>
+                    <li>සමාගම ශ්‍රී ලංකාව තුළ හෝ පිටත කිසිදු නීති විරෝධී සූදුවක් හෝ බලපත්‍ර නොලත් ඔට්ටු තැබීමේ කටයුත්තක් ප්‍රවර්ධනය නොකරයි, පහසුකම් සපයන්නේ නැත, හෝ ක්‍රියාත්මක නොකරයි.</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>4. අවදානම පිළිගැනීම</h2>
+                <div class="warning-box">
+                    <p><strong>වැදගත්:</strong> ඔබ පහත සඳහන් කරුණු පිළිගෙන පිළිගනියි:</p>
+                </div>
+                <ul>
+                    <li>ක්‍රීඩා හා ඔට්ටු තැබීමේ කටයුතු වලට සහභාගී වීම මුදල් අහිමි වීමේ හැකියාව ඇතුළුව මූල්‍ය අවදානමක් ඇතුළත් වේ.</li>
+                    <li>මෙම වේදිකාව ලබා දෙන්නේ විනෝදාස්වාද කටයුතු සඳහා පමණි.</li>
+                    <li>Play Port (Private) Limited කිසිදු ජයග්‍රහණයක් සහතික නොකරයි, සහ පෙර ප්‍රතිඵල හෝ ප්‍රතිඵල අනාගත සාර්ථකත්වය අදහස් නොකරයි.</li>
+                    <li>ඔබ ස්වෙච්ඡාවෙන් සහ ඔබේම අවදානමක් මත සහභාගී වේ.</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>5. වගකීමක් හෝ සහතිකයක් නොමැත</h2>
+                <p>සියලුම සේවාවන්, තොරතුරු සහ ක්‍රීඩා අන්තර්ගතය "ඇති පරිදි" සහ "ලබා ගත හැකි පරිදි" ලබා දේ.</p>
+                <ul>
+                    <li>Play Port (Private) Limited වේදිකාව බාධාවකින් තොර, දෝෂ රහිත, හෝ ආරක්ෂක දුර්වලතා වලින් තොර වන බවට වගකීමක් නොදක්වයි.</li>
+                    <li>තාක්ෂණික දෝෂ, මෘදුකාංග දෝෂ, හෝ සේවා බිඳවැටීම් සඳහා සමාගම වග කියන්නේ නැත.</li>
+                    <li>ක්‍රීඩා ප්‍රතිඵල තීරණය වන්නේ බලපත්‍රලාභී අහඹුකරණ හෝ ඇල්ගොරිතම පද්ධති මගිනි, එවා අවසන් සහ බැඳී ඇත.</li>
+                    <li>ඔබ ක්‍රීඩා කරන අතරතුර ක්‍රීඩාව නැවුම් වී ඔබේ වාරය හෝ ප්‍රගතිය නැති වුවහොත්, කිසිදු පාඩුවක් හෝ අපහසුතාවක් සඳහා PlayPort වග කියන්නේ නැත.</li>
+                    <li>භ්‍රමණය අතරතුර ඔබේ වාරය කල් ඉකුත් වුවහොත්, මග හැරුණු අවස්ථාවක් හෝ පාඩුවක් සඳහා PlayPort වග කියන්නේ නැත.</li>
+                    <li>ක්‍රීඩා කරන අතරතුර ඔබේ අන්තර්ජාල සම්බන්ධතාවය නැති වුවහොත් හෝ අස්ථාවර වුවහොත්, ඉන් ඇතිවන කිසිදු ගැටළුවක් හෝ පාඩුවක් සඳහා PlayPort වග කියන්නේ නැත.</li>
+                    <li>මුදල් ආපසු ගැනීමේ ඉල්ලීමක් ඉදිරිපත් කිරීමට ක්‍රීඩකයන් මුලින්ම ක්‍රීඩාව සම්පූර්ණ කළ යුතුය.</li>
+                    <li>ඔබේ SIM කාඩ්පත ඉවත් කළහොත්, හෝ OTP ලබා ගත නොහැකි නම් සහ එම නිසා ලොග් වීමට නොහැකි නම්, ඔබේ ගිණුම් ප්‍රවේශයට ඇතිවන කිසිදු බලපෑමක් සඳහා PlayPort වග කියන්නේ නැත.</li>
+                    <li>මුදල් ආපසු ගැනීමේ ඉල්ලීමක් කරන විට ඔබ වැරදි ගිණුම් විස්තර ලබා දුන්නේ නම්, වැරදි තොරතුරු හේතුවෙන් ඇතිවන කිසිදු ප්‍රමාදයක්, ගනුදෙනු අසාර්ථකත්වයක්, හෝ පාඩුවක් සඳහා PlayPort වග කියන්නේ නැත.</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>6. වගකිවයුතු ක්‍රීඩාව</h2>
+                <div class="important-notice">
+                    <p><strong>අපි වගකිවයුතු ක්‍රීඩාවට කැපවී සිටිමු.</strong> Play Port (Private) Limited සියලුම පරිශීලකයින් ආරක්ෂිතව සහ ඔවුන්ගේ හැකියාවන් තුළ සහභාගී වීමට දිරිගන්වයි.</p>
+                </div>
+                <ul>
+                    <li>පරිශීලකයින්ට ලබා ගත හැකි අවස්ථාවලදී ස්ව-බහිෂ්කරණයක් ඉල්ලා සිටීමට හෝ තැන්පතු/වියදම් සීමා සැකසීමට හැකිය.</li>
+                    <li>ඔබට සූදු ගැටළුවක් ඇතැයි ඔබ විශ්වාස කරන්නේ නම්, කරුණාකර වෘත්තීය උපකාර ලබා ගන්න.</li>
+                    <li><strong>ශ්‍රී ලංකාවේ සහාය සේවා:</strong> සුමිත්‍රයෝ ශ්‍රී ලංකා හොට්ලයින්: 0112 682535</li>
+                    <li>බලහත්කාර සූදුව හෝ අවභාවිතය පෙන්නුම් කරන ගිණුම් සමාගම විසින් අත්හිටුවීමට හෝ ස්ථිර වශයෙන් වසා දැමීමට හැකිය.</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>7. මූල්‍ය ගනුදෙනු</h2>
+                <ul>
+                    <li>සියලුම තැන්පතු, ආපසු ගැනීම් සහ මූල්‍ය ගනුදෙනු Play Port (Private) Limited විසින් අනුමත කරන ලද බලයලත් ගෙවීම් මාර්ග හරහා සිදු කළ යුතුය.</li>
+                    <li>පරිශීලකයින් 2006 අංක 6 දරන මූල්‍ය ගනුදෙනු වාර්තාකරණ පනත සහ අදාළ මුදල් විශුද්ධිකරණ විරෝධී (AML) සහ ත්‍රස්තවාදී මූල්‍යකරණ විරෝධී (CTF) රෙගුලාසි වලට අනුකූල විය යුතුය.</li>
+                    <li>සැක සහිත, වංචනික, හෝ නීති විරෝධී ක්‍රියාකාරකම් ඇති අවස්ථාවලදී ගනුදෙනු රඳවා තබා ගැනීමට හෝ ආපසු හැරවීමට සමාගමට අයිතිය ඇත.</li>
+                    <li><strong>අනිවාර්ය ක්‍රීඩා සීමාව:</strong> පරිශීලකයෙකු තැන්පතුවක් කළ පසු, ආපසු ගැනීමේ ඉල්ලීමක් කිරීමට සුදුසුකම් ලැබීමට පෙර තැන්පත් කළ මුදලින් අවම වශයෙන් <strong>1.5 ගුණයක්</strong> ක්‍රීඩා කිරීමට (ඔට්ටු ඇල්ලීමට) ඔවුන්ට අවශ්‍ය වේ. උදාහරණයක් ලෙස, පරිශීලකයෙකු රු. 1,000ක් තැන්පත් කළහොත්, ඕනෑම ආපසු ගැනීමේ ඉල්ලීමක් ආරම්භ කිරීමට පෙර ක්‍රීඩාව තුළ අවම වශයෙන් රු. 1,500ක් ඔට්ටු තැබිය යුතුය.</li>
+                    <li><strong>මුල් ආපසු ගැනීමේ දඬුවම:</strong> 1.5x ක්‍රීඩා අවශ්‍යතාවය සපුරාලීමකින් තොරව පරිශීලකයෙකු ආපසු ගැනීමක් ඉල්ලා සිටින්නේ නම්, ආපසු ගැනීමේ මුදලින් <strong>20%ක්</strong> සැකසුම්/පරිපාලන ගාස්තුවක් ලෙස අඩු කිරීමට සමාගමට අයිතිය ඇත. ඉතිරි 80% පරිශීලකයාට නිකුත් කෙරේ.</li>
+                    <li><strong>ආපසු ගැනීමේ සීමා:</strong> එක් ගනුදෙනුවකට අවසර දෙන අවම ආපසු ගැනීමේ මුදල <strong>රු. 1,000</strong> වන අතර, එක් ගනුදෙනුවකට අවසර දෙන උපරිම ආපසු ගැනීමේ මුදල <strong>රු. 5,000</strong> වේ. මෙම පරාසයෙන් පිටත ඉල්ලීම් සකසනු නොලැබේ.</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>8. වගකීම් සීමා කිරීම</h2>
+                <p>ශ්‍රී ලංකා නීතිය මගින් අවසර දී ඇති සම්පූර්ණ ප්‍රමාණයට, Play Port (Private) Limited, එහි අධ්‍යක්ෂවරුන්, සේවකයින් සහ අනුබද්ධිතයන් පහත සඳහන් කිසිවක් සඳහා වග කියන්නේ නැත:</p>
+                <ul>
+                    <li>මූල්‍ය පාඩු, ජයග්‍රහණ අහිමි වීම, හෝ ලාභ;</li>
+                    <li>වක්‍ර, අහඹු, හෝ ප්‍රතිවිපාක හානි;</li>
+                    <li>සේවා බිඳවැටීම්, පද්ධති දෝෂ, හෝ අනවසර ප්‍රවේශය;</li>
+                    <li>තෙවන පාර්ශවීය සේවා සපයන්නන්ගේ ක්‍රියා හෝ අතපසුවීම්.</li>
+                </ul>
+                <p>වේදිකාව සම්බන්ධයෙන් ඔබේ අතෘප්තිය සඳහා ඔබේ එකම පිළියම එහි භාවිතය නැවැත්වීමයි.</p>
+            </div>
+
+            <div class="section">
+                <h2>9. පරිශීලක වගකීම්</h2>
+                <p>මෙම වේදිකාව භාවිතා කිරීමෙන්, ඔබ පහත සඳහන් දේට එකඟ වේ:</p>
+                <ul>
+                    <li>ඔබේ පිවිසුම් අක්තපත්‍ර ආරක්ෂිතව සහ රහසිගතව තබා ගැනීම;</li>
+                    <li>ලියාපදිංචි වීමේදී හෝ ගනුදෙනු කිරීමේදී නිවැරදි සහ සත්‍ය තොරතුරු සැපයීම;</li>
+                    <li>මුදල් විශුද්ධිකරණය, වංචාව, හෝ නීති විරෝධී කටයුතු සඳහා වේදිකාව භාවිතා නොකිරීම;</li>
+                    <li>වේදිකාව හෝ එහි ප්‍රතිඵල හැක් කිරීමට, ආපසු හැරවීමට, හෝ හසුරුවීමට උත්සාහ නොකිරීම.</li>
+                </ul>
+                <p>මෙම බැඳීම් උල්ලංඝනය කිරීම වහාම ගිණුම් අවසන් කිරීමට, ජයග්‍රහණ අහිමි වීමට, සහ ශ්‍රී ලංකා නීතිය යටතේ නෛතික ක්‍රියාමාර්ග ගැනීමට හේතු විය හැකිය.</p>
+            </div>
+
+            <div class="section">
+                <h2>10. බුද්ධිමය දේපල</h2>
+                <ul>
+                    <li>වේදිකාවේ ඇති සියලුම වෙළඳ ලකුණු, ක්‍රීඩා මෘදුකාංග, පෙළ, ග්‍රැෆික්, අතුරුමුහුණත් සහ අනෙකුත් ද්‍රව්‍ය Play Port (Private) Limited හි සුවිශේෂ දේපල වේ.</li>
+                    <li>පූර්ව ලිඛිත අවසරයකින් තොරව ඔබට කිසිදු ද්‍රව්‍යයක් ප්‍රතිනිෂ්පාදනය කිරීමට, බෙදා හැරීමට, හෝ වෙනස් කිරීමට නොහැකිය.</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>11. ආරවුල් විසඳීම</h2>
+                <ul>
+                    <li>මෙම ගිවිසුමෙන් උද්ගතවන හෝ ඊට අදාළ ඕනෑම ආරවුලක්, මතභේදයක්, හෝ හිමිකම් ප්‍රකාශයක් මුලින්ම මිත්‍රශීලීව විසඳා ගැනීමට උත්සාහ කරනු ඇත.</li>
+                    <li>විසඳා නොගත හොත්, එය ශ්‍රී ලංකාවේ කොළඹ අධිකරණවල සුවිශේෂ අධිකරණ බලයට ඉදිරිපත් කරනු ලැබේ.</li>
+                    <li>කටයුතු ඉංග්‍රීසි භාෂාවෙන් සිදු කරනු ලබන අතර ශ්‍රී ලංකා නීතිය අදාළ වේ.</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>12. නියමයන් වෙනස් කිරීම්</h2>
+                <ul>
+                    <li>Play Port (Private) Limited පූර්ව දැනුම්දීමකින් තොරව ඕනෑම අවස්ථාවක මෙම නියමයන් සංශෝධනය කිරීමට, වෙනස් කිරීමට, හෝ යාවත්කාලීන කිරීමට අයිතිය රඳවාගනී.</li>
+                    <li>වෙනස්කම් වේදිකාවේ පළ කිරීමෙන් පසු බලාත්මක වේ. දිගටම භාවිතා කිරීම සංශෝධිත නියමයන් පිළිගැනීමක් බවට පත් වේ.</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>13. පාලන නීතිය</h2>
+                <p>මෙම ගිවිසුම ශ්‍රී ලංකා ප්‍රජාතාන්ත්‍රික සමාජවාදී ජනරජයේ නීති අනුව පාලනය වන අතර අර්ථකථනය කරනු ලැබේ.</p>
+            </div>
+
+            <div class="section">
+                <h2>14. අවසන් වගවීම</h2>
+                <p>Play Port (Private) Limited මෙම වේදිකාව ක්‍රියාත්මක කරන්නේ බලපත්‍රලාභී ක්‍රීඩා සහ විනෝදාස්වාද කටයුතු සඳහා පමණි.</p>
+                <p>එවැනි කටයුතු සීමා කර ඇති අධිකරණ බල ප්‍රදේශවල පරිශීලකයින් ඉලක්ක කර ගැනීම හෝ නීති විරෝධී සූදුව ප්‍රවර්ධනය කිරීම සමාගම සිදු නොකරයි.</p>
+                <p><strong>ලියාපදිංචි වීමෙන්, පිවිසීමෙන්, හෝ වේදිකාව භාවිතා කිරීමෙන්, ඔබ පහත සඳහන් කරුණු තහවුරු කරයි:</strong></p>
+                <ul>
+                    <li>ඔන්ලයින් ක්‍රීඩාව හා සම්බන්ධ අවදානම් ඔබ තේරුම් ගනියි;</li>
+                    <li>ඔබ ස්වෙච්ඡාවෙන් සහ නීත්‍යානුකූලව සහභාගී වේ; සහ</li>
+                    <li>මෙම ගිවිසුමේ අඩංගු සියලුම නියමයන් සහ වගකීම් ඔබ පිළිගනියි.</li>
+                </ul>
+            </div>
+
+            <div class="footer">
+                <p>&copy; 2025 Play Port (Private) Limited. සියලුම හිමිකම් ඇවිරිණි.</p>
+                <p>ප්‍රශ්න හෝ ගැටළු සඳහා, කරුණාකර info@playport.lk හරහා අප හා සම්බන්ධ වන්න</p>
+            </div>
+        </div>
+
+        <!-- ============================================ -->
+        <!-- TAMIL VERSION -->
+        <!-- ============================================ -->
+        <div id="lang-ta" class="lang-content lang-ta">
+            <div class="header">
+                <h1>விதிமுறைகள் மற்றும் நிபந்தனைகள்</h1>
+                <div class="effective-date">அமலுக்கு வரும் தேதி: 2025 நவம்பர் 1</div>
+            </div>
+
+            <div class="company-info">
+                <p><strong>இணையதளம்/செயலி பெயர்:</strong> Play Port</p>
+                <p><strong>இயக்குநர்:</strong> Play Port (Private) Limited</p>
+                <p><strong>பதிவு செய்யப்பட்ட முகவரி:</strong> 5வது மாடி, கோபுரம் 03, AVIC Astoria, 418 R.A. டி சில்வா மாவத்தை, கொழும்பு 03, இலங்கை</p>
+                <p><strong>மின்னஞ்சல்:</strong> info@playport.lk</p>
+                <p><strong>தொலைபேசி:</strong> +94 76 779 9646</p>
+                <p><strong>இணையதளம்:</strong> <a href="http://www.playport.lk" style="color: #667eea;">www.playport.lk</a></p>
+            </div>
+
+            <div class="section">
+                <h2>1. விதிமுறைகளை ஏற்றுக்கொள்ளுதல்</h2>
+                <p>இந்த இணையதளம், மொபைல் செயலி அல்லது தொடர்புடைய சேவைகள் ("மேடை") ஆகியவற்றை அணுகுவதன் அல்லது பயன்படுத்துவதன் மூலம், இந்த பொறுப்புத் துறப்பு மற்றும் விதிமுறைகள் ஒப்பந்தத்தால் ("ஒப்பந்தம்") கட்டுப்படுவதற்கு நீங்கள் ஒப்புக்கொள்கிறீர்கள்.</p>
+                <p>இந்த விதிமுறைகளின் எந்தப் பகுதியையும் நீங்கள் ஏற்கவில்லை எனில், மேடையை உடனடியாகப் பயன்படுத்துவதை நிறுத்த வேண்டும்.</p>
+                <p>இந்த ஒப்பந்தம், தனியுரிமைக் கொள்கையுடன் சேர்ந்து, Play Port (Private) Limited ("நிறுவனம்", "நாங்கள்", "எங்கள்") மற்றும் மேடையின் பயனர்கள் ("நீங்கள்", "உங்கள்") இடையேயான அனைத்து செயல்பாடுகளையும் தொடர்புகளையும் நிர்வகிக்கிறது.</p>
+            </div>
+
+            <div class="section">
+                <h2>2. சட்டப்பூர்வ தகுதி</h2>
+                <ul>
+                    <li>பங்கேற்க நீங்கள் குறைந்தபட்சம் 18 வயதுடையவராகவும் சட்டப்பூர்வமாகத் தகுதியுடையவராகவும் இருக்க வேண்டும்.</li>
+                    <li>உங்கள் இடத்திற்குப் பொருந்தும் சட்டங்களின் கீழ் ஆன்லைன் சூதாட்டம் அல்லது விளையாட்டு சட்டப்பூர்வமானது என்பதை உறுதிப்படுத்துவதற்கு நீங்கள் பொறுப்பாவீர்கள்.</li>
+                    <li>ஆன்லைன் விளையாட்டு கட்டுப்படுத்தப்பட்ட அல்லது தடைசெய்யப்பட்ட அதிகார வரம்புகளில் (இலங்கையின் சில பகுதிகள் உட்பட) உள்ள பயனர்களின் அணுகல் அல்லது பங்கேற்பு கண்டிப்பாகத் தடைசெய்யப்பட்டுள்ளது.</li>
+                    <li>எந்த நேரத்திலும் வயது அல்லது அடையாள ஆதாரத்தைக் கோர மற்றும் சரிபார்ப்பு வழங்கப்படாவிட்டால் அணுகலை இடைநிறுத்த Play Port (Private) Limited உரிமையைக் கொண்டுள்ளது.</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>3. உரிமம் மற்றும் இணக்கம்</h2>
+                <ul>
+                    <li>Play Port (Private) Limited 1988 ஆம் ஆண்டின் 40 ஆம் இலக்க சூதாட்டம் மற்றும் விளையாட்டு வரிச் சட்டம் (திருத்தப்பட்டபடி) மற்றும் இலங்கையின் பிற பொருந்தக்கூடிய ஒழுங்குமுறைகளுக்கு உட்பட்டு இயங்குகிறது.</li>
+                    <li>நிறுவனம் 2006 ஆம் ஆண்டின் 19 ஆம் இலக்க மின்னணு பரிவர்த்தனைகள் சட்டம் மற்றும் 2007 ஆம் ஆண்டின் 24 ஆம் இலக்க கணினி குற்றங்கள் சட்டத்தைப் பின்பற்றுகிறது.</li>
+                    <li>நிறுவனம் இலங்கைக்கு உள்ளேயோ வெளியேயோ எந்தவொரு சட்டவிரோத விளையாட்டையும் உரிமம் பெறாத சூதாட்ட நடவடிக்கையையும் ஊக்குவிக்கவோ, எளிதாக்கவோ அல்லது இயக்கவோ இல்லை.</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>4. ஆபத்து ஒப்புதல்</h2>
+                <div class="warning-box">
+                    <p><strong>முக்கியம்:</strong> பின்வருவனவற்றை நீங்கள் ஒப்புக்கொள்கிறீர்கள்:</p>
+                </div>
+                <ul>
+                    <li>விளையாட்டு மற்றும் சூதாட்ட நடவடிக்கைகளில் பங்கேற்பது பணம் இழப்பு உள்ளிட்ட நிதி ஆபத்தை உள்ளடக்கியது.</li>
+                    <li>இந்த மேடை பொழுதுபோக்கு நோக்கங்களுக்காக மட்டுமே வழங்கப்படுகிறது.</li>
+                    <li>Play Port (Private) Limited எந்த வெற்றியையும் உத்தரவாதம் அளிக்காது, கடந்த கால முடிவுகள் அல்லது விளைவுகள் எதிர்கால வெற்றியைக் குறிக்காது.</li>
+                    <li>நீங்கள் தானாக முன்வந்து உங்கள் சொந்த ஆபத்தில் பங்கேற்கிறீர்கள்.</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>5. உத்தரவாதம் அல்லது பொறுப்பு இல்லை</h2>
+                <p>அனைத்து சேவைகள், தகவல்கள் மற்றும் விளையாட்டு உள்ளடக்கங்கள் "உள்ளபடி" மற்றும் "கிடைக்கும்படி" வழங்கப்படுகின்றன.</p>
+                <ul>
+                    <li>மேடை இடையூறு இல்லாமலும், பிழையற்றதாகவும், பாதுகாப்பு பாதிப்புகள் இல்லாமலும் இருக்கும் என்று Play Port (Private) Limited உத்தரவாதம் அளிக்கவில்லை.</li>
+                    <li>தொழில்நுட்பப் பிழைகள், மென்பொருள் பிழைகள் அல்லது சேவை குறுக்கீடுகளுக்கு நிறுவனம் பொறுப்பல்ல.</li>
+                    <li>விளையாட்டு முடிவுகள் உரிமம் பெற்ற சீரற்ற அல்லது வழிமுறை அமைப்புகளால் தீர்மானிக்கப்படுகின்றன மற்றும் இறுதியானவை மற்றும் கட்டுப்பட்டவை.</li>
+                    <li>நீங்கள் விளையாடும்போது விளையாட்டு புதுப்பிக்கப்பட்டு உங்கள் முறை அல்லது முன்னேற்றத்தை இழந்தால், எந்த இழப்பு அல்லது சிரமத்திற்கும் PlayPort பொறுப்பல்ல.</li>
+                    <li>சுழற்சியின் போது உங்கள் முறை காலாவதியானால், தவறவிட்ட வாய்ப்பு அல்லது இழப்புக்கு PlayPort பொறுப்பல்ல.</li>
+                    <li>விளையாடும்போது உங்கள் இணைய இணைப்பு இழந்தாலோ அல்லது நிலையற்றதாக இருந்தாலோ, அதன் விளைவாக ஏற்படும் எந்தவொரு பிரச்சினைகள் அல்லது இழப்புகளுக்கும் PlayPort பொறுப்பல்ல.</li>
+                    <li>பணம் திரும்பப் பெறும் கோரிக்கையைச் சமர்ப்பிக்க, விளையாட்டாளர்கள் முதலில் விளையாட்டை முடிக்க வேண்டும்.</li>
+                    <li>உங்கள் SIM கார்டு அகற்றப்பட்டால் அல்லது OTP பெற முடியாமல் உள்நுழைய முடியாவிட்டால், உங்கள் கணக்கு அணுகலில் ஏற்படும் எந்தவொரு தாக்கத்திற்கும் PlayPort பொறுப்பல்ல.</li>
+                    <li>பணம் திரும்பப் பெறும் கோரிக்கை செய்யும் போது நீங்கள் தவறான கணக்கு விவரங்களை வழங்கினால், தவறான தகவலின் காரணமாக ஏற்படும் எந்த தாமதம், பரிவர்த்தனை தோல்விகள் அல்லது இழப்புகளுக்கும் PlayPort பொறுப்பல்ல.</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>6. பொறுப்பான விளையாட்டு</h2>
+                <div class="important-notice">
+                    <p><strong>நாங்கள் பொறுப்பான விளையாட்டுக்கு உறுதிபூண்டுள்ளோம்.</strong> Play Port (Private) Limited அனைத்து பயனர்களையும் பாதுகாப்பாகவும் அவர்களின் வசதிக்கேற்பவும் ஈடுபட ஊக்குவிக்கிறது.</p>
+                </div>
+                <ul>
+                    <li>பயனர்கள் சுய-விலக்கு கோரலாம் அல்லது கிடைக்குமிடத்தில் வைப்பு/செலவு வரம்புகளை அமைக்கலாம்.</li>
+                    <li>உங்களுக்கு சூதாட்ட பிரச்சினை இருப்பதாக நீங்கள் நம்பினால், தயவுசெய்து தொழில்முறை உதவியை நாடவும்.</li>
+                    <li><strong>இலங்கையில் ஆதரவு சேவைகள்:</strong> சுமித்ராயோ இலங்கை ஹாட்லைன்: 0112 682535</li>
+                    <li>கட்டாய சூதாட்டம் அல்லது தவறான பயன்பாட்டின் அறிகுறிகளைக் காட்டும் கணக்குகளை நிறுவனம் இடைநிறுத்தலாம் அல்லது நிரந்தரமாக மூடலாம்.</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>7. நிதி பரிவர்த்தனைகள்</h2>
+                <ul>
+                    <li>அனைத்து வைப்புத்தொகை, பணம் திரும்பப் பெறுதல் மற்றும் பண பரிவர்த்தனைகள் Play Port (Private) Limited அங்கீகரித்த அதிகாரப்பூர்வ கட்டண சேனல்கள் வழியாக செய்யப்பட வேண்டும்.</li>
+                    <li>பயனர்கள் 2006 ஆம் ஆண்டின் 6 ஆம் இலக்க நிதி பரிவர்த்தனைகள் அறிக்கையிடல் சட்டம் மற்றும் பொருந்தக்கூடிய பணமோசடி எதிர்ப்பு (AML) மற்றும் பயங்கரவாதத்திற்கு எதிரான நிதியளிப்பு (CTF) விதிமுறைகளுக்கு இணங்க வேண்டும்.</li>
+                    <li>சந்தேகத்திற்கிடமான, மோசடியான அல்லது சட்டவிரோத செயல்பாடு ஏற்பட்டால் பரிவர்த்தனைகளை நிறுத்த அல்லது தலைகீழாக மாற்ற நிறுவனத்திற்கு உரிமை உள்ளது.</li>
+                    <li><strong>கட்டாய விளையாட்டு தேவை:</strong> ஒரு பயனர் வைப்புத்தொகை செய்த பிறகு, பணம் திரும்பப் பெறுவதற்கான கோரிக்கையை வைப்பதற்கு தகுதி பெறுவதற்கு முன்பு வைப்புத்தொகையின் குறைந்தபட்சம் <strong>1.5 மடங்கு</strong> விளையாட (பணயம் வைக்க) வேண்டும். உதாரணமாக, ஒரு பயனர் LKR 1,000 வைப்பு செய்தால், எந்த ஒரு பணம் திரும்பப் பெறும் கோரிக்கையை தொடங்குவதற்கு முன்பு குறைந்தபட்சம் LKR 1,500 விளையாட்டில் பணயம் வைக்க வேண்டும்.</li>
+                    <li><strong>முன்கூட்டியே பணம் திரும்பப் பெறும் அபராதம்:</strong> 1.5x விளையாட்டு தேவையை நிறைவேற்றாமல் பணம் திரும்பப் பெற ஒரு பயனர் கோரினால், செயலாக்க/நிர்வாகக் கட்டணமாக பணம் திரும்பப் பெறும் தொகையில் <strong>20%</strong> கழிக்க நிறுவனத்திற்கு உரிமை உள்ளது. மீதமுள்ள 80% பயனருக்கு வழங்கப்படும்.</li>
+                    <li><strong>பணம் திரும்பப் பெறும் வரம்புகள்:</strong> ஒரு பரிவர்த்தனைக்கு அனுமதிக்கப்படும் குறைந்தபட்ச பணம் திரும்பப் பெறும் தொகை <strong>LKR 1,000</strong> ஆகவும், ஒரு பரிவர்த்தனைக்கு அனுமதிக்கப்படும் அதிகபட்ச பணம் திரும்பப் பெறும் தொகை <strong>LKR 5,000</strong> ஆகவும் இருக்கும். இந்த வரம்பிற்கு வெளியே உள்ள கோரிக்கைகள் செயலாக்கப்பட மாட்டாது.</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>8. பொறுப்பின் வரம்பு</h2>
+                <p>இலங்கைச் சட்டத்தால் அனுமதிக்கப்பட்ட முழு அளவிற்கும், Play Port (Private) Limited, அதன் இயக்குநர்கள், ஊழியர்கள் மற்றும் துணை நிறுவனங்கள் பின்வருவனவற்றுக்கு பொறுப்பாக மாட்டார்கள்:</p>
+                <ul>
+                    <li>நிதி இழப்புகள், வெற்றி இழப்புகள் அல்லது லாபங்கள்;</li>
+                    <li>மறைமுக, தற்செயலான அல்லது விளைவான சேதங்கள்;</li>
+                    <li>சேவை இடையூறுகள், கணினி பிழைகள் அல்லது அங்கீகரிக்கப்படாத அணுகல்;</li>
+                    <li>மூன்றாம் தரப்பு சேவை வழங்குநர்களின் செயல்கள் அல்லது தவறுகள்.</li>
+                </ul>
+                <p>மேடையில் அதிருப்திக்கு உங்கள் ஒரே தீர்வு அதன் பயன்பாட்டை நிறுத்துவதாகும்.</p>
+            </div>
+
+            <div class="section">
+                <h2>9. பயனர் பொறுப்புகள்</h2>
+                <p>இந்த மேடையைப் பயன்படுத்துவதன் மூலம், நீங்கள் ஒப்புக்கொள்கிறீர்கள்:</p>
+                <ul>
+                    <li>உங்கள் உள்நுழைவு சான்றுகளை பாதுகாப்பாகவும் இரகசியமாகவும் வைத்திருத்தல்;</li>
+                    <li>பதிவு செய்யும்போது அல்லது பரிவர்த்தனை செய்யும்போது துல்லியமான மற்றும் உண்மையான தகவல்களை வழங்குதல்;</li>
+                    <li>பணமோசடி, மோசடி அல்லது சட்டவிரோத நோக்கங்களுக்காக மேடையைப் பயன்படுத்தாமை;</li>
+                    <li>மேடை அல்லது அதன் முடிவுகளை ஹேக் செய்ய, தலைகீழ்-பொறியியல் செய்ய, அல்லது கையாள முயற்சிக்காமை.</li>
+                </ul>
+                <p>இந்த கடமைகளை மீறுவது உடனடி கணக்கு நிறுத்தம், வெற்றி இழப்பு மற்றும் இலங்கை சட்டத்தின் கீழ் சட்ட நடவடிக்கையை விளைவிக்கலாம்.</p>
+            </div>
+
+            <div class="section">
+                <h2>10. அறிவுசார் சொத்து</h2>
+                <ul>
+                    <li>மேடையில் உள்ள அனைத்து வர்த்தக முத்திரைகள், விளையாட்டு மென்பொருள், உரை, கிராபிக்ஸ், இடைமுகங்கள் மற்றும் பிற பொருட்கள் Play Port (Private) Limited இன் பிரத்யேக சொத்தாகும்.</li>
+                    <li>முன்கூட்டிய எழுத்துப்பூர்வ அனுமதியின்றி நீங்கள் எந்தப் பொருளையும் இனப்பெருக்கம் செய்யவோ, விநியோகிக்கவோ அல்லது மாற்றவோ முடியாது.</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>11. தகராறு தீர்வு</h2>
+                <ul>
+                    <li>இந்த ஒப்பந்தத்திலிருந்து எழும் அல்லது தொடர்புடைய எந்தவொரு தகராறு, சர்ச்சை அல்லது உரிமைகோரல் முதலில் சுமூகமாக தீர்க்க முயற்சிக்கப்படும்.</li>
+                    <li>தீர்க்கப்படாவிட்டால், இலங்கை, கொழும்பு நீதிமன்றங்களின் பிரத்யேக அதிகார வரம்பிற்கு சமர்ப்பிக்கப்படும்.</li>
+                    <li>நடவடிக்கைகள் ஆங்கிலத்தில் நடத்தப்படும், இலங்கை சட்டம் பொருந்தும்.</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>12. விதிமுறைகள் திருத்தங்கள்</h2>
+                <ul>
+                    <li>Play Port (Private) Limited எந்த நேரத்திலும் முன்னறிவிப்பின்றி இந்த விதிமுறைகளை திருத்த, மாற்ற அல்லது புதுப்பிக்க உரிமை உள்ளது.</li>
+                    <li>மாற்றங்கள் மேடையில் வெளியிடப்பட்ட பிறகு நடைமுறைக்கு வரும். தொடர்ந்து பயன்படுத்துவது திருத்தப்பட்ட விதிமுறைகளை ஏற்றுக்கொள்வதாகும்.</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>13. ஆளும் சட்டம்</h2>
+                <p>இந்த ஒப்பந்தம் இலங்கை சனநாயக சோசலிசக் குடியரசின் சட்டங்களின்படி நிர்வகிக்கப்படும் மற்றும் விளக்கப்படும்.</p>
+            </div>
+
+            <div class="section">
+                <h2>14. இறுதி பொறுப்புத் துறப்பு</h2>
+                <p>Play Port (Private) Limited இந்த மேடையை உரிமம் பெற்ற விளையாட்டு மற்றும் பொழுதுபோக்கு நோக்கங்களுக்காக மட்டுமே இயக்குகிறது.</p>
+                <p>இத்தகைய நடவடிக்கைகள் கட்டுப்படுத்தப்பட்ட அதிகார வரம்புகளில் உள்ள பயனர்களை இலக்காகக் கொள்ளவோ அல்லது சட்டவிரோத சூதாட்டத்தை ஊக்குவிக்கவோ நிறுவனம் இல்லை.</p>
+                <p><strong>பதிவு செய்வதன், உள்நுழைவதன் அல்லது மேடையைப் பயன்படுத்துவதன் மூலம், நீங்கள் உறுதிப்படுத்துகிறீர்கள்:</strong></p>
+                <ul>
+                    <li>ஆன்லைன் விளையாட்டுடன் தொடர்புடைய ஆபத்துகளை நீங்கள் புரிந்துகொள்கிறீர்கள்;</li>
+                    <li>நீங்கள் தானாக முன்வந்து சட்டப்பூர்வமாக பங்கேற்கிறீர்கள்; மற்றும்</li>
+                    <li>இந்த ஒப்பந்தத்தில் உள்ள அனைத்து விதிமுறைகளையும் பொறுப்புகளையும் நீங்கள் ஏற்றுக்கொள்கிறீர்கள்.</li>
+                </ul>
+            </div>
+
+            <div class="footer">
+                <p>&copy; 2025 Play Port (Private) Limited. அனைத்து உரிமைகளும் பாதுகாக்கப்பட்டவை.</p>
+                <p>கேள்விகள் அல்லது கவலைகளுக்கு, தயவுசெய்து info@playport.lk இல் எங்களைத் தொடர்பு கொள்ளவும்</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function switchLang(lang, btn) {
+            // Hide all language contents
+            document.querySelectorAll('.lang-content').forEach(el => {
+                el.classList.remove('active');
+            });
+            
+            // Remove active from all buttons
+            document.querySelectorAll('.lang-btn').forEach(el => {
+                el.classList.remove('active');
+            });
+            
+            // Show selected language
+            document.getElementById('lang-' + lang).classList.add('active');
+            
+            // Set button as active
+            btn.classList.add('active');
+            
+            // Update html lang attribute
+            document.documentElement.lang = lang;
+            
+            // Scroll to top smoothly
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+    </script>
+</body>
+</html>
